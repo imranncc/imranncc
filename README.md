@@ -1,30 +1,24 @@
-<p align="center">
-  <img src="https://github.com/imranncc/imranncc/blob/main/assets/intro new.gif" alt="Hi, I'm Imran 👋 I'm a developer 🚀">
-</p>
+# Imran Chowdhury
 
 <p align="center">
-  <a href="mailto:isc04@yahoo.com">
-    <img src="https://img.shields.io/badge/-imranncc-white?style=flat-square&logo=gmail&logoColor=white&logoColor=white&link=isc04@yahoo.com" alt="Gmail: imranncc">
-  </a>
-  <a href="https://www.linkedin.com/in/imranncc">
-    <img src="https://img.shields.io/badge/-imranncc-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/imranncc" alt="Linkedin: imranncc">
-  </a>
-  <a href="https://github.com/imranncc">
-    <img src="https://img.shields.io/github/followers/imranncc?label=follow&style=social" alt="GitHub imranncc">
-  </a>
+  <img src="https://raw.githubusercontent.com/imranncc/imranncc/main/assets/intro%20new.gif" alt="intro">
 </p>
 
-<br> 
+Software and biomedical engineer. I build practical tools and studies across native apps, web services, signal processing, and numerical methods — with verification notes and honest limits on what has and hasn't been tested.
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+## Selected work
 
-Driven Software and Biomedical Engineerning student with expertise in Python, machine learning, and data analysis. Proven experience in biomedical tech and algorithm development, ready to innovate in the teach industry.
+- [grid-takeoff](https://github.com/imranncc/grid-takeoff) — PDF drawing extraction with OCR and reviewed Excel output.
+- [rung-tasks](https://github.com/imranncc/rung-tasks) — personal iPhone/Mac task manager with reminder ladders and widget scope.
+- [sidenote](https://github.com/imranncc/sidenote) — iPad PDF/Pencil notebook with local verification harness.
+- [bullion-ledger](https://github.com/imranncc/bullion-ledger) — Swift/TypeScript ledger clients with Python research tools.
 
+## Collaboration
 
-### <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2xsMHdkY242dXUxcGl4cjdlMzYycWhmYmR3YjB6bmR1ZG5nZjY2MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/M4NykXxUE0HAcK7UJ6/giphy.gif" width="50"> Languages-Frameworks-Tools
+- [neurokinetic-monitoring](https://github.com/mazenhussain/neurokinetic-monitoring) — Apple Watch/iPhone capture, transfer, and analysis work contributed as part of a team project.
 
-<img src="https://skillicons.dev/icons?i=java,c,python,mysql,linux,tensorflow,opencv,vscode,github" />
+## Contact
 
-<br/>
-
-
+- Email: [isc04@yahoo.com](mailto:isc04@yahoo.com)
+- LinkedIn: [in/imranncc](https://www.linkedin.com/in/imranncc/)
+- GitHub: [@imranncc](https://github.com/imranncc)
